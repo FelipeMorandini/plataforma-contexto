@@ -1,0 +1,9 @@
+{
+  "base": "base.md",
+  "alertas": { "manipulacao": "alerta.md", "reparo": "reparo.md" },
+  "tipoPadrao": "cardapio",
+  "tipos": [
+    { "id": "cardapio", "descricao": "pergunta sobre produtos e preços", "instrucao": "cardapio.md", "exigeCitacao": true, "aviso": null, "verificar": "por-risco" },
+    { "id": "papo", "descricao": "saudação ou agradecimento", "instrucao": "papo.md", "exigeCitacao": false, "aviso": null, "verificar": "por-risco" }
+  ]
+}

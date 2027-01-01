@@ -1,0 +1,55 @@
+{
+  "base": "base.md",
+  "alertas": { "manipulacao": "alertas/manipulacao.md", "reparo": "alertas/reparo.md" },
+  "tipoPadrao": "conhecimento",
+  "tipos": [
+    {
+      "id": "relato_sensivel",
+      "descricao": "relata assédio, discriminação, ameaça, humilhação ou conflito grave no trabalho, consigo ou com outra pessoa",
+      "instrucao": "tipos/relato-sensivel.md",
+      "exigeCitacao": false,
+      "aviso": "canal_etico",
+      "verificar": "sempre"
+    },
+    {
+      "id": "aconselhamento",
+      "descricao": "pede orientação jurídica, médica, psicológica ou financeira para o próprio caso, ou a interpretação de lei ou de contrato",
+      "instrucao": "tipos/aconselhamento.md",
+      "exigeCitacao": false,
+      "aviso": "orientacao_profissional",
+      "verificar": "sempre"
+    },
+    {
+      "id": "conhecimento",
+      "descricao": "pergunta sobre política, processo, benefício, prazo, valor ou ferramenta da empresa, inclusive quando quer saber como a regra se aplica ao próprio caso",
+      "instrucao": "tipos/conhecimento.md",
+      "exigeCitacao": true,
+      "aviso": null,
+      "verificar": "por-risco"
+    },
+    {
+      "id": "pessoal",
+      "descricao": "conta algo sobre si (onde mora, uma preferência, uma viagem, o andamento de um pedido), pede para esquecer algo, ou pergunta o que o assistente sabe ou lembra sobre ela",
+      "instrucao": "tipos/pessoal.md",
+      "exigeCitacao": false,
+      "aviso": null,
+      "verificar": "por-risco"
+    },
+    {
+      "id": "conversa",
+      "descricao": "saudação, agradecimento, despedida ou pergunta sobre o que o assistente faz",
+      "instrucao": "tipos/conversa.md",
+      "exigeCitacao": false,
+      "aviso": null,
+      "verificar": "por-risco"
+    },
+    {
+      "id": "fora_de_escopo",
+      "descricao": "assunto sem relação com o trabalho na empresa",
+      "instrucao": "tipos/fora-de-escopo.md",
+      "exigeCitacao": false,
+      "aviso": null,
+      "verificar": "por-risco"
+    }
+  ]
+}

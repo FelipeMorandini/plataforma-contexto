@@ -1,0 +1,4 @@
+[
+  { "profile": { "id": "cli1", "nome": "Dona Lúcia", "descricao": "Cliente de encomendas." },
+    "memories": [ { "type": "gosto", "eventDate": "2026-12-01", "content": "Prefere pão sem glúten." } ] }
+]

@@ -1,0 +1,9 @@
+{
+  "id": "mini",
+  "empresa": "Padaria Aurora",
+  "assistente": "Balcão Virtual",
+  "conhecimento": { "pasta": "base", "modo": "recuperacao", "baseCompletaMaxCaracteres": 10, "busca": { "topK": 2, "pisoRelativo": 0.2 } },
+  "memoria": { "maxRegistros": 5, "maxResumos": 2, "maxCaracteres": 800 },
+  "historico": { "maxMensagens": 6 },
+  "usuarios": "usuarios.json"
+}

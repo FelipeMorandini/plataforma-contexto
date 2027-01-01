@@ -1,0 +1,14 @@
+{
+  "id": "arvo",
+  "empresa": "Arvo Tecnologia",
+  "assistente": "Assistente do Colaborador",
+  "conhecimento": {
+    "pasta": "base",
+    "modo": "auto",
+    "baseCompletaMaxCaracteres": 120000,
+    "busca": { "topK": 6, "pisoRelativo": 0.45 }
+  },
+  "memoria": { "maxRegistros": 20, "maxResumos": 5, "maxCaracteres": 3000 },
+  "historico": { "maxMensagens": 16 },
+  "usuarios": "usuarios.json"
+}

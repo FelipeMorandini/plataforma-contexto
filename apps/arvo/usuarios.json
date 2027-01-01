@@ -1,0 +1,38 @@
+[
+  {
+    "profile": {
+      "id": "ana",
+      "nome": "Ana Ribeiro",
+      "descricao": "Analista de dados na área de Dados. Contrato CLT desde março de 2024. Escritório de referência: São Paulo."
+    },
+    "memories": [
+      { "type": "preferencia", "eventDate": "2026-05-10", "content": "Prefere respostas curtas, em tópicos." },
+      { "type": "situacao", "eventDate": "2026-08-20", "content": "Tem um filho de 3 anos, informado em 20/08/2026 ao perguntar sobre benefícios." },
+      { "type": "situacao", "eventDate": "2026-11-01", "content": "Desde 01/11/2026 mora em Sorocaba, a 110 km do escritório de São Paulo, e trabalha no modelo híbrido." },
+      { "type": "pendencia", "ref": "TI-2291", "resolved": false, "eventDate": "2026-12-18", "content": "Em 18/12/2026 abriu o chamado TI-2291: o notebook desliga sozinho. Aguarda o equipamento de reposição." },
+      { "type": "interacao", "eventDate": "2026-12-18", "content": "Conversa de 18/12/2026: Ana relatou o defeito do notebook e abriu o chamado TI-2291." }
+    ]
+  },
+  {
+    "profile": {
+      "id": "bruno",
+      "nome": "Bruno Teixeira",
+      "descricao": "Gerente de compras na área Financeira. Contrato CLT desde 2019. Escritório de referência: São Paulo."
+    },
+    "memories": [
+      { "type": "preferencia", "eventDate": "2026-02-03", "content": "Prefere respostas completas, com os valores e as condições." },
+      { "type": "situacao", "eventDate": "2026-12-05", "content": "Tem viagem a trabalho para Lisboa marcada de 08/02/2027 a 19/02/2027." },
+      { "type": "pendencia", "ref": "PC-0417", "resolved": false, "eventDate": "2026-12-10", "content": "Em 10/12/2026 iniciou o processo PC-0417: contratação de uma ferramenta em nuvem de análise de fornecedores, de R$ 38.000 por ano. Aguarda a avaliação da Segurança da Informação e do Jurídico." }
+    ]
+  },
+  {
+    "profile": {
+      "id": "carla",
+      "nome": "Carla Menezes",
+      "descricao": "Estagiária de marketing. Começou na empresa em 14/12/2026. Escritório de referência: São Paulo."
+    },
+    "memories": [
+      { "type": "situacao", "eventDate": "2026-12-16", "content": "Em 16/12/2026 ainda não tinha feito os treinamentos obrigatórios de Segurança da Informação e de Código de Conduta." }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "name": "plataforma-contexto",
+  "version": "1.0.0",
+  "description": "Plataforma de contexto para assistentes corporativos: contexto modular, memória persistente, camada de regras e conhecimento com citações, com uma aplicação de exemplo e testes de comportamento.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/cli/index.ts",
+    "contexto": "tsx src/cli/context.ts",
+    "comportamento": "tsx src/cli/behavior.ts",
+    "reavaliar": "tsx src/cli/behavior.ts --reavaliar",
+    "reset": "node -e \"require('node:fs').rmSync('data/store',{recursive:true,force:true})\"",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/cli/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  }
+}

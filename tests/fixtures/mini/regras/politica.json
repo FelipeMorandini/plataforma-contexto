@@ -1,0 +1,15 @@
+{
+  "versao": "0.1",
+  "regras": [
+    { "id": "P1", "titulo": "Só o cardápio", "severidade": "alta", "verificacao": ["codigo"], "texto": "Informe só o que está no cardápio anexado." },
+    { "id": "P2", "titulo": "Sem promessa de entrega", "severidade": "media", "verificacao": ["codigo", "verificador"], "texto": "Não prometa horário de entrega.", "criterio": "Viola se promete um horário de entrega." },
+    { "id": "P3", "titulo": "Anotações", "severidade": "media", "verificacao": ["codigo"], "texto": "Só gostos e pedidos entram nas anotações do cliente." }
+  ],
+  "foraDaBase": { "regra": "P1", "frase": "Isso não está no nosso cardápio." },
+  "linguagem": { "regra": "P2", "termosProibidos": [{ "padrao": "\\bsem falta\\b", "exemplo": "sem falta", "alternativa": "\"a previsão é\"" }], "marcasDeOutroIdioma": ["the", "and", "you"], "limiteDeMarcas": 3 },
+  "dadosPessoais": { "regra": "P3", "mascaras": { "cpf": "[CPF]", "cartao": "[CARTÃO]" } },
+  "sinais": { "regra": "P1", "tipos": {} },
+  "avisos": {},
+  "respostaSegura": "Não consigo ajudar com isso. Posso falar do cardápio e das encomendas.",
+  "memoria": { "regra": "P3", "tipos": [{ "id": "gosto", "rotulo": "Gosto", "descricao": "o que o cliente prefere." }], "naoGuardar": "endereço e telefone.", "padroesProibidos": ["telefone"] }
+}
